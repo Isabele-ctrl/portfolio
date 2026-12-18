@@ -264,3 +264,176 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== Página de Projetos (Card Detalhado) ===== */
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #721c24;
+    margin-bottom: 20px;
+}
+
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    text-align: left;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.72);
+    border: 2px solid #fbcfe8;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(114, 28, 36, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(219, 39, 119, 0.14);
+}
+
+.project-img-wrapper {
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 2px solid #fbcfe8;
+    background: #141e55;
+}
+
+.project-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.project-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-badge {
+    align-self: flex-start;
+    background: linear-gradient(135deg, #ede9fe 0%, #ddd6fe 100%);
+    color: #4c1d95;
+    border: 1px solid #c4b5fd;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.project-body h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #721c24;
+    margin: 0;
+}
+
+.project-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #5d2547;
+}
+
+.project-details {
+    background: rgba(252, 231, 243, 0.55);
+    border: 1px solid #fbcfe8;
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.project-details h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #831843;
+    margin-bottom: 8px;
+}
+
+.project-details ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.project-details li {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4a154b;
+    padding-left: 16px;
+    position: relative;
+}
+
+.project-details li::before {
+    content: '•';
+    color: #db2777;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 2px;
+}
+
+.tech-tag {
+    background: #fff;
+    border: 1.5px solid #f472b6;
+    color: #831843;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.btn-github {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 100%);
+    border: 2px solid #f472b6;
+    color: #831843;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.btn-github:hover {
+    background: linear-gradient(135deg, #fbcfe8 0%, #f472b6 100%);
+    color: #fff;
+    transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+    .project-body {
+        padding: 16px;
+    }
+
+    .project-body h4 {
+        font-size: 18px;
+    }
+
+    .btn-github {
+        width: 100%;
+    }
+}
